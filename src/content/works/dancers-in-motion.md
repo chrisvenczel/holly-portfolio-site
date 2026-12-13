@@ -6,5 +6,5 @@ medium: Print
 dimensions: 5 × 5 in
 image: /images/dancers-in-motion.png
 alt: A print of dancers in motion.
-order: 1
+order: 9
 ---

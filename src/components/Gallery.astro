@@ -30,3 +30,26 @@ const resolveImage = (src: string) =>
     ))}
   </ul>
 )}
+
+<script>
+  // Masonry layout: each item spans as many small grid rows as its height
+  // needs, so different-shaped pieces interlock while keeping left-to-right order.
+  const ROW = 8; // must match grid-auto-rows in global.css
+
+  document.querySelectorAll<HTMLElement>('.gallery').forEach((gallery) => {
+    gallery.classList.add('is-masonry');
+    const gap = 24; // vertical space between items, in px
+
+    const observer = new ResizeObserver((entries) => {
+      for (const entry of entries) {
+        const figure = entry.target as HTMLElement;
+        const item = figure.parentElement;
+        if (!item) continue;
+        const span = Math.ceil((figure.getBoundingClientRect().height + gap) / ROW);
+        item.style.gridRowEnd = `span ${span}`;
+      }
+    });
+
+    gallery.querySelectorAll('.gallery-item figure').forEach((fig) => observer.observe(fig));
+  });
+</script>

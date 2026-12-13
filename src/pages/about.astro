@@ -5,11 +5,51 @@ import Layout from '../layouts/Layout.astro';
 <Layout title="About | Holly Alaine Arts">
   <section class="about-page">
     <h1>About the Artist</h1>
+    <div class="about-layout">
     <div class="about-body">
       <p>Holly Alaine (Holly Alaine Arts) is an art educator, visual artist, live art performer, face and body painter, art historian and photographer! She is originally from Annapolis, Maryland, USA and has been in Ottawa less than one year. She earned her Bachelor of Fine Arts in Studio Art and Art History from Concordia University in Montréal in June 2024.</p>
       <p>Holly's artistic practice explores figures, portraits, animals, and the natural world, often through feminist and magical themes. Working primarily in painting, drawing, and printmaking, she also transforms secondhand clothing with embroidery and fabric paint.</p>
       <p>Since 2017, she has worked as a face and body painter at events including parties, festivals, concerts, and dance performances. Holly is now offering live art performances, creating portraits of performers in action during concerts and other events!</p>
       <p>Holly currently teaches online art classes for children through Miss Jenny's Studio and is teaching in person at the Glebe Centre (Abbotsford) and GNAG in the Glebe. She leads workshops, paint-and-sip events, small group classes, and private art tutoring for all ages. Holly is also available for custom artwork, upcycled clothing commissions, live art performances and face and body painting bookings.</p>
     </div>
+    <figure class="about-image">
+      <img src="/images/featured.png" alt="Holly Alaine Staples in her studio, surrounded by her artwork" width="1888" height="1856" />
+    </figure>
+    </div>
   </section>
 </Layout>
+
+<style>
+  .about-page {
+    max-width: 66rem;
+  }
+
+  .about-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 42rem) minmax(0, 20rem);
+    gap: 2.5rem;
+    align-items: start;
+  }
+
+  .about-image {
+    margin: 0;
+  }
+
+  .about-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+  }
+
+  @media (max-width: 52rem) {
+    .about-layout {
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+    }
+
+    .about-image {
+      max-width: 24rem;
+    }
+  }
+</style>

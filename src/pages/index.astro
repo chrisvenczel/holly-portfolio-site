@@ -2,7 +2,7 @@
 import Layout from '../layouts/Layout.astro';
 
 const base = import.meta.env.BASE_URL.replace(/\/+$/, '');
-const featuredImage = `${base}/images/featured.png`;
+const featuredImage = `${base}/images/headshot.jpg`;
 
 const navCards = [
   { href: `${base}/gallery`,   label: 'Art Gallery',           bg: `${base}/images/greg.jpg` },
@@ -19,7 +19,7 @@ const navCards = [
       <p class="hero-desc">Holly Alaine is an art educator, visual artist, live art performer, face and body painter, art historian and photographer! Available for custom art commissions, art education for all ages (workshops, group classes, 1 on 1 tutoring) and face/body painting in Ottawa, Ontario, Canada.</p>
     </div>
     <figure class="hero-image">
-      <img src={featuredImage} alt="Holly Alaine Staples in her studio, surrounded by her artwork" />
+      <img src={featuredImage} alt="Headshot of Holly Alaine Staples smiling in front of a wall of her artwork" />
     </figure>
   </section>
 
