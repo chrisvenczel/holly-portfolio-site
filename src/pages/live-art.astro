@@ -5,7 +5,8 @@ import Layout from '../layouts/Layout.astro';
 <Layout title="Live Art Performance | Holly Alaine Arts">
   <section class="live-art-page">
     <h1>Live Art Performance</h1>
-
+    <div class="live-art-layout">
+    <div class="live-art-body">
     <p class="lede">
       I am searching for musicians that would like to be painted live at an upcoming performance
       this Fall/Winter! I create either group figure paintings or portraits of performers on stage
@@ -34,13 +35,58 @@ import Layout from '../layouts/Layout.astro';
         Jessica Pearson and the East Wind, Raphael Weinroth-Browne
       </li>
     </ul>
+    </div>
+    <div class="live-art-images">
+      <figure>
+        <img src="/images/raphael-painting-live.jpg" alt="Holly painting a live portrait of cellist Raphael Weinroth-Browne as he performs on stage" width="2000" height="1333" loading="lazy" />
+      </figure>
+      <figure>
+        <img src="/images/alysha-brilla-grassroots-festival-2026.jpg" alt="Painting of Alysha Brilla holding a guitar in a flowing blue and green gown, created live at the Ottawa Grassroots Festival" width="1920" height="2652" loading="lazy" />
+      </figure>
+    </div>
+    </div>
   </section>
 </Layout>
 
 <style>
   .live-art-page {
-    max-width: 42rem;
+    max-width: 100%;
     padding: 2rem 0 1rem;
+  }
+
+  .live-art-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+    gap: 2.5rem;
+    align-items: start;
+  }
+
+  .live-art-images {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+
+  .live-art-images figure {
+    margin: 0;
+  }
+
+  .live-art-images img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+  }
+
+  @media (max-width: 52rem) {
+    .live-art-layout {
+      grid-template-columns: 1fr;
+      gap: 1.5rem;
+    }
+
+    .live-art-images {
+      max-width: 100%;
+    }
   }
 
   .live-art-page h1 {

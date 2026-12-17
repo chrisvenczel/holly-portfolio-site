@@ -6,5 +6,5 @@ medium: Oil on canvas
 dimensions: 36 × 36 in
 image: /images/selfportrait.JPG
 alt: An oil painting of Holly Alaine, self portrait
-order: 4
+order: 5
 ---
