@@ -1,6 +1,8 @@
-# holly-portfolio-site
+# 🎨 Holly Alaine Arts
 
-Portfolio site for Holly — paintings, drawings, and photography. Built with [Astro](https://astro.build/) as a static site and deployed to GitHub Pages.
+Portfolio site for Holly Staples with a gallery, events, and contact information.
+
+Built with [Astro](https://astro.build/) as a static site and deployed to GitHub Pages.
 
 ## Links
 
